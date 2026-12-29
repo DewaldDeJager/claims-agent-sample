@@ -34,3 +34,5 @@ curl http://127.0.0.1:8000/claims --json '{
 ```
 
 The commands for the tests and checks are in [AGENTS.md](AGENTS.md).
+
+<!-- A test of the GitHub App for agents. Not to be merged. -->
